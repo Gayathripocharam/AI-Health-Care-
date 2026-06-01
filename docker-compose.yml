@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: health_admin
+      POSTGRES_PASSWORD: health_password
+      POSTGRES_DB: healthcare_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U health_admin -d healthcare_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - DATABASE_URL=postgresql://health_admin:health_password@postgres:5432/healthcare_db
+      - ENVIRONMENT=development
+      # DO NOT PUT LIVE SECRETS HERE. 
+      # For local dev, put them in a `.env` file and use `env_file: .env`
+      - USE_MOCK_AUTH=true
+      - USE_MOCK_AI=true
+      - USE_MOCK_PAYMENT=true
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

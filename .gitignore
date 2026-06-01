@@ -1,0 +1,27 @@
+# Environments
+backend/venv/
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database
+healthcare.db
+
+# Sensitive local configurations
+backend/.env
+.env
+.env.local
+
+# Operating System Files
+.DS_Store
+Thumbs.db

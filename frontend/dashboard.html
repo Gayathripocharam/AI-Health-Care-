@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Portal | Antigravity Telehealth</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Razorpay Checkout SDK -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body class="bg-gradient-dark-radial min-h-screen text-slate-100 flex flex-col font-sans">
+
+    <!-- Global Navigation -->
+    <nav class="glass-panel border-b border-slate-800 sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3 cursor-pointer" onclick="window.location.href='index.html'">
+            <div class="p-2 bg-teal-500/10 rounded-lg border border-teal-500/20 glow-teal">
+                <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 10.5V20a2 2 0 01-2 2H7a2 2 0 01-2-2v-9.5m14 0V9a2 2 0 00-2-2h-3.5m0 0V4.5a2 2 0 00-2-2h-3a2 2 0 00-2 2V7H5a2 2 0 00-2 2v1.5m14 0h-4.5M5 10.5h4.5m0 0V7m0 3.5v9.5"></path>
+                </svg>
+            </div>
+            <span class="text-xl font-bold text-white tracking-wide">Antigravity Health</span>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-6">
+            <a href="dashboard.html" class="text-sm text-teal-400 font-semibold border-b-2 border-teal-400 pb-1">Patient Portal</a>
+            <a href="book.html" class="text-sm text-slate-300 hover:text-teal-400 font-medium transition duration-200">Book Consult</a>
+            <a href="ai-assistant.html" class="text-sm text-slate-300 hover:text-teal-400 font-medium transition duration-200">AI Assistant</a>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <div class="flex items-center gap-3 hidden sm:flex px-3 py-1.5 bg-slate-900/50 rounded-full border border-slate-800">
+                <div class="w-7 h-7 rounded-full bg-gradient-teal-indigo flex items-center justify-center text-xs font-bold text-white shadow-md">
+                    <span id="nav-user-initial">👤</span>
+                </div>
+                <div class="flex flex-col">
+                    <span id="nav-user-name" class="text-xs text-white font-bold leading-tight">Loading...</span>
+                    <span id="nav-user-role" class="text-[9px] text-teal-400 font-bold uppercase tracking-wider leading-tight">Patient</span>
+                </div>
+            </div>
+            <button id="btn-logout" class="px-4 py-2 border border-slate-700 hover:bg-slate-800 hover:border-slate-600 rounded-xl text-xs font-semibold text-slate-300 hover:text-white transition duration-200 shadow-sm">
+                Log Out
+            </button>
+        </div>
+    </nav>
+
+    <!-- Master Dashboard Console Grid -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-8 md:px-6 space-y-8 animate-fade-in-up">
+        
+        <!-- Welcome banner -->
+        <div class="glass-panel p-6 rounded-2xl border border-slate-800/80 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+            <div>
+                <h1 class="text-2xl md:text-3xl font-extrabold text-white tracking-tight">
+                    Welcome back, <span id="dash-user-name" class="text-gradient-teal-indigo">Patient</span>!
+                </h1>
+                <p class="text-xs text-slate-400 mt-1">Review clinical files, join scheduled virtual consultations, or check medical histories.</p>
+            </div>
+            
+            <div class="flex gap-3">
+                <button onclick="window.location.href='book.html'" class="px-5 py-3 bg-gradient-teal-indigo hover:shadow-lg hover:shadow-teal-500/20 text-white font-bold text-xs rounded-xl transition duration-200 transform active:scale-95 glow-hover-teal">
+                    Book Medical Specialist
+                </button>
+                <button onclick="window.location.href='ai-assistant.html'" class="px-5 py-3 bg-slate-900 border border-slate-850 hover:bg-slate-800 hover:text-white font-bold text-xs rounded-xl transition duration-200 transform active:scale-95">
+                    Consult AI Assistant
+                </button>
+            </div>
+        </div>
+
+        <!-- Metrics Overview Panel -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+            <!-- Metric Card 1 -->
+            <div class="glass-card p-5 rounded-2xl border border-slate-800 flex items-center justify-between">
+                <div>
+                    <p class="text-[9px] font-semibold text-slate-500 uppercase tracking-wider">Scheduled Consultations</p>
+                    <h3 id="stat-total-bookings" class="text-2xl font-extrabold text-white mt-1">0</h3>
+                </div>
+                <div class="w-10 h-10 rounded-xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400 text-lg">
+                    📅
+                </div>
+            </div>
+            
+            <!-- Metric Card 2 -->
+            <div class="glass-card p-5 rounded-2xl border border-slate-800 flex items-center justify-between">
+                <div>
+                    <p class="text-[9px] font-semibold text-slate-500 uppercase tracking-wider">Active Video Rooms</p>
+                    <h3 id="stat-active-rooms" class="text-2xl font-extrabold text-white mt-1">0</h3>
+                </div>
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 text-lg">
+                    🎥
+                </div>
+            </div>
+
+            <!-- Metric Card 3 -->
+            <div class="glass-card p-5 rounded-2xl border border-slate-800 flex items-center justify-between">
+                <div>
+                    <p class="text-[9px] font-semibold text-slate-500 uppercase tracking-wider">Completed Transactions</p>
+                    <h3 id="stat-payments" class="text-2xl font-extrabold text-white mt-1">0</h3>
+                </div>
+                <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-lg">
+                    💳
+                </div>
+            </div>
+        </div>
+
+        <!-- Split Layout Panel -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <!-- Left 2/3 Content: Upcoming & Past Appointments -->
+            <div class="lg:col-span-2 space-y-8">
+                
+                <!-- Upcoming consultations list -->
+                <div class="glass-panel p-6 rounded-2xl border border-slate-800">
+                    <h3 class="text-lg font-bold text-white mb-6 flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 bg-teal-400 rounded-full glow-teal"></span>
+                        Active Scheduled Consultations
+                    </h3>
+                    
+                    <div id="upcoming-appointments-container" class="space-y-4">
+                        <!-- Loaded dynamically -->
+                        <div class="py-12 text-center text-slate-400 animate-pulse text-xs">
+                            🔍 Accessing scheduler databases...
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Historical Check-ups list -->
+                <div class="glass-panel p-6 rounded-2xl border border-slate-800">
+                    <h3 class="text-lg font-bold text-white mb-6 flex items-center gap-2">
+                        <span>📁</span> Completed & Cancelled Histories
+                    </h3>
+                    
+                    <div id="past-appointments-container" class="space-y-4">
+                        <!-- Loaded dynamically -->
+                        <div class="py-6 text-center text-slate-500 text-xs">
+                            No medical records found.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right 1/3 Content: AI Screening logs & Quick stats -->
+            <div class="lg:col-span-1 space-y-6">
+                
+                <!-- AI logs console -->
+                <div class="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col">
+                    <h3 class="text-md font-bold text-white mb-2 flex items-center gap-2">
+                        <span>🤖</span> AI Symptoms History
+                    </h3>
+                    <p class="text-[10px] text-slate-400 mb-4">Click a medical screen to review symptom advice summaries.</p>
+                    
+                    <div id="ai-history-container" class="space-y-3 flex-1">
+                        <!-- Loaded dynamically -->
+                        <div class="py-6 text-center text-slate-500 text-xs">
+                            No symptom screening logs recorded.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Prescription View Modal -->
+    <div id="view-prescription-modal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden">
+        <div class="w-full max-w-md glass-panel rounded-2xl border border-slate-800 shadow-2xl p-6 relative animate-fade-in-up">
+            
+            <button id="view-modal-close" class="absolute top-4 right-4 text-slate-400 hover:text-white transition duration-200">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+
+            <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                📄 Medical Prescription
+            </h3>
+            
+            <div id="prescription-content" class="space-y-4 text-sm text-slate-300">
+                <div class="py-6 text-center text-slate-500 animate-pulse text-xs">
+                    Fetching prescription details...
+                </div>
+            </div>
+
+            <button onclick="document.getElementById('view-prescription-modal').classList.add('hidden')" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-semibold py-3 rounded-xl transition duration-300 mt-6">
+                Close Document
+            </button>
+        </div>
+    </div>
+
+    <!-- Global Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Scripts Module -->
+    <script type="module" src="js/dashboard.js?v=2"></script>
+</body>
+</html>

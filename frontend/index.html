@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Health | AI-Powered Telemedicine Platform</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body class="bg-gradient-dark-radial min-h-screen text-slate-100 flex flex-col font-sans overflow-x-hidden">
+
+    <!-- Glowing Background Halos for high-end aesthetic -->
+    <div class="absolute top-10 left-10 w-[500px] h-[500px] bg-teal-500/10 rounded-full blur-[140px] pointer-events-none"></div>
+    <div class="absolute top-[400px] right-10 w-[500px] h-[500px] bg-indigo-500/10 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <!-- Navigation Header -->
+    <nav class="glass-panel border-b border-slate-800 px-6 py-4 flex items-center justify-between sticky top-0 z-50">
+        <div class="flex items-center gap-3 cursor-pointer" onclick="window.location.href='index.html'">
+            <div class="p-2 bg-teal-500/10 rounded-lg border border-teal-500/20 glow-teal">
+                <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 10.5V20a2 2 0 01-2 2H7a2 2 0 01-2-2v-9.5m14 0V9a2 2 0 00-2-2h-3.5m0 0V4.5a2 2 0 00-2-2h-3a2 2 0 00-2 2V7H5a2 2 0 00-2 2v1.5m14 0h-4.5M5 10.5h4.5m0 0V7m0 3.5v9.5"></path>
+                </svg>
+            </div>
+            <span class="text-xl font-bold text-white tracking-wide">Antigravity Health</span>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-8">
+            <a href="dashboard.html" class="text-sm text-slate-300 hover:text-teal-400 font-medium transition duration-200">Patient Portal</a>
+            <a href="book.html" class="text-sm text-slate-300 hover:text-teal-400 font-medium transition duration-200">Book Consult</a>
+            <a href="ai-assistant.html" class="text-sm text-slate-300 hover:text-teal-400 font-medium transition duration-200">AI Assistant</a>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <a href="auth.html" id="btn-nav-login" class="px-5 py-2.5 bg-gradient-teal-indigo text-white font-semibold text-xs rounded-xl shadow-lg hover:shadow-teal-500/15 hover:scale-[1.03] transition duration-200 transform active:scale-95 glow-hover-teal">
+                Get Started
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-7xl w-full mx-auto px-6 pt-16 pb-20 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+        
+        <!-- Hero Details -->
+        <div class="space-y-8 text-center lg:text-left animate-fade-in-up">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-teal-500/10 border border-teal-500/20 rounded-full text-xs font-bold text-teal-400 glow-teal">
+                <span>✨</span> AI-EMPOWERED CLINICAL CARE
+            </div>
+            
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-white leading-tight tracking-tight">
+                Next-Gen Healthcare <br>
+                <span class="text-gradient-teal-indigo">Empowered by AI.</span>
+            </h1>
+            
+            <p class="text-slate-400 text-md max-w-xl leading-relaxed mx-auto lg:mx-0">
+                Unlock immediate symptom checks using Google Gemini AI, schedule digital appointments, and participate in securely encrypted clinical video sessions with certified experts.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                <a href="ai-assistant.html" class="px-8 py-4 bg-gradient-teal-indigo hover:shadow-xl hover:shadow-teal-500/25 text-white font-bold rounded-xl text-sm transition duration-200 text-center transform hover:scale-[1.02] active:scale-95 glow-hover-teal">
+                    Consult AI Assistant
+                </a>
+                <a href="book.html" class="px-8 py-4 bg-slate-900/60 hover:bg-slate-800 hover:text-white border border-slate-800 hover:border-slate-700 text-slate-300 font-bold rounded-xl text-sm transition duration-200 text-center transform hover:scale-[1.02] active:scale-95">
+                    Book Specialized Doctor
+                </a>
+            </div>
+
+            <!-- Stats Badge list -->
+            <div class="grid grid-cols-3 gap-6 pt-8 border-t border-slate-850 max-w-md mx-auto lg:mx-0">
+                <div>
+                    <h4 class="text-2xl font-extrabold text-teal-400">99.2%</h4>
+                    <p class="text-[10px] text-slate-500 uppercase tracking-wider mt-1">AI Screening Match</p>
+                </div>
+                <div>
+                    <h4 class="text-2xl font-extrabold text-indigo-400">0s</h4>
+                    <p class="text-[10px] text-slate-500 uppercase tracking-wider mt-1">Wait Time for AI</p>
+                </div>
+                <div>
+                    <h4 class="text-2xl font-extrabold text-teal-400">100%</h4>
+                    <p class="text-[10px] text-slate-500 uppercase tracking-wider mt-1">HIPAA Compliant Room</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Dynamic Graphical Presentation Frame -->
+        <div class="relative lg:block flex items-center justify-center">
+            
+            <!-- Graphic Container Card -->
+            <div class="w-full max-w-lg glass-panel p-8 rounded-3xl border border-slate-800 shadow-2xl relative z-10 glow-indigo">
+                
+                <!-- Clinical Room Preview Graphics -->
+                <div class="h-64 rounded-2xl bg-slate-950/80 border border-slate-850 flex flex-col items-center justify-center text-center relative overflow-hidden">
+                    <!-- Heartbeat pulse -->
+                    <div class="absolute inset-0 flex items-center justify-center opacity-10 pointer-events-none scale-150">
+                        <svg class="w-full text-teal-400" viewBox="0 0 100 20" fill="none" stroke="currentColor" stroke-width="0.5">
+                            <path d="M0,10 L40,10 L45,2 L50,18 L55,8 L60,10 L100,10"></path>
+                        </svg>
+                    </div>
+
+                    <div class="p-4 bg-teal-500/10 rounded-full border border-teal-500/25 text-teal-400 text-3xl mb-4 glow-teal z-10 animate-bounce">
+                        👨‍⚕️
+                    </div>
+                    <h3 class="text-lg font-bold text-white z-10">Private Virtual Consultation</h3>
+                    <p class="text-[10px] text-teal-400 font-mono mt-1 z-10 tracking-widest uppercase">HD Video / High Security Enabled</p>
+                </div>
+
+                <!-- Small Floating Panel overlays -->
+                <div class="absolute -top-6 -right-6 glass-panel py-3 px-5 rounded-2xl border border-teal-500/25 flex items-center gap-3 animate-pulse glow-teal hidden sm:flex">
+                    <span class="text-lg">🤖</span>
+                    <div class="text-left">
+                        <p class="text-[10px] font-extrabold text-white">Symptom Checker</p>
+                        <p class="text-[8px] text-slate-400">Live AI Consultation Powered by Gemini</p>
+                    </div>
+                </div>
+
+                <div class="absolute -bottom-6 -left-6 glass-panel py-3.5 px-5 rounded-2xl border border-indigo-500/25 flex items-center gap-3 glow-indigo hidden sm:flex">
+                    <span class="text-lg">💳</span>
+                    <div class="text-left">
+                        <p class="text-[10px] font-extrabold text-white">Razorpay Secure</p>
+                        <p class="text-[8px] text-slate-400">One-click checkout</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Features Overview -->
+    <section class="max-w-7xl w-full mx-auto px-6 py-20 border-t border-slate-850">
+        <h2 class="text-2xl md:text-3xl font-extrabold text-center text-white mb-12">How Antigravity Transforms Telehealth</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Feature 1 -->
+            <div class="glass-card p-8 rounded-2xl border border-slate-800 space-y-4">
+                <div class="w-12 h-12 rounded-xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400 text-xl font-bold">
+                    🤖
+                </div>
+                <h3 class="text-lg font-bold text-white">AI Symptom Assistant</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">
+                    Describe your symptoms and receive instant structured health insights powered by Gemini. Summarizes wellness checklists and suggests the exact medical specialist you need.
+                </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="glass-card p-8 rounded-2xl border border-slate-800 space-y-4">
+                <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-xl font-bold">
+                    🎥
+                </div>
+                <h3 class="text-lg font-bold text-white">Jitsi Video Rooms</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">
+                    Zero installations needed. Enter fully encrypted virtual rooms directly within your browser window using secure, auto-generated single-use consultation IDs.
+                </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="glass-card p-8 rounded-2xl border border-slate-800 space-y-4">
+                <div class="w-12 h-12 rounded-xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400 text-xl font-bold">
+                    💳
+                </div>
+                <h3 class="text-lg font-bold text-white">Secure Payments</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">
+                    Quickly checkout with Razorpay integrations supporting cards, UPI, wallets, and net banking. Includes signature verification to ensure payment security.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-auto border-t border-slate-850 bg-slate-950/60 py-8 px-6 text-center text-slate-500 text-xs">
+        <p>© 2026 Antigravity Health Inc. All rights reserved. Platform for MVP demonstrations and clinical scheduling simulations.</p>
+    </footer>
+
+    <script type="module">
+        import { authService } from './js/auth/authService.js';
+        
+        const btnNavLogin = document.getElementById("btn-nav-login");
+        
+        authService.initPromise.then(() => {
+            if (authService.currentUser) {
+                // If logged in, button says 'Go to Dashboard'
+                btnNavLogin.textContent = "Go to Dashboard";
+                btnNavLogin.setAttribute("href", "dashboard.html");
+            }
+        });
+    </script>
+</body>
+</html>

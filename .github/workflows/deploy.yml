@@ -1,0 +1,58 @@
+name: AI Healthcare CI/CD
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  backend-test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+        cache: 'pip'
+
+    - name: Install dependencies
+      working-directory: ./backend
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+    - name: Lint and formatting check
+      working-directory: ./backend
+      run: |
+        # In a real project, we would run flake8 or black here. 
+        # For now, we just ensure python syntax is valid.
+        python -m py_compile main.py
+
+    - name: Validate Backend Docker Build
+      working-directory: ./backend
+      run: |
+        docker build -t ai-healthcare-backend:latest .
+
+  frontend-test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Validate Frontend Docker Build
+      working-directory: ./frontend
+      run: |
+        docker build -t ai-healthcare-frontend:latest .
+
+  deploy-render:
+    needs: [backend-test-and-build]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Render Deployment
+        # In a real pipeline, you would use Render's Deploy Hooks API
+        run: echo "Code verified. Deploy hook to Render would be triggered here."

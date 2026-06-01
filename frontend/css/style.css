@@ -1,0 +1,217 @@
+/* Modern Custom Global Styles & Premium Aesthetics */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    
+    /* Harmonious Teal & Indigo Medical Palette */
+    --color-primary: 250, 70%, 55%;    /* Indigo Technology */
+    --color-secondary: 162, 80%, 40%;  /* Teal Health */
+    --color-bg-dark: 222, 47%, 11%;    /* Deep Space Black */
+    --color-card-dark: 223, 47%, 16%;  /* Dark Slate Card */
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: hsl(222, 47%, 8%);
+    color: #f8fafc;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+}
+
+/* Custom Scrollbar for Premium Feel */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: hsl(222, 47%, 8%);
+}
+::-webkit-scrollbar-thumb {
+    background: hsl(223, 47%, 20%);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: hsla(250, 70%, 55%, 0.6);
+}
+
+/* Glassmorphism Panels */
+.glass-panel {
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-light {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+    background: rgba(30, 41, 59, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+    transform: translateY(-4px);
+    background: rgba(30, 41, 59, 0.6);
+    border-color: hsla(162, 80%, 40%, 0.3);
+    box-shadow: 0 12px 24px -10px rgba(162, 80, 40, 0.15);
+}
+
+/* Glowing Neon Elements */
+.glow-indigo {
+    box-shadow: 0 0 20px -5px rgba(99, 102, 241, 0.3);
+}
+
+.glow-teal {
+    box-shadow: 0 0 20px -5px rgba(20, 184, 166, 0.3);
+}
+
+.glow-hover-teal:hover {
+    box-shadow: 0 0 25px -3px rgba(20, 184, 166, 0.45);
+}
+
+.text-gradient-teal-indigo {
+    background: linear-gradient(135deg, #14b8a6 0%, #6366f1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-teal-indigo {
+    background: linear-gradient(135deg, #0d9488 0%, #4f46e5 100%);
+}
+
+.bg-gradient-dark-radial {
+    background: radial-gradient(circle at top, hsl(223, 47%, 16%) 0%, hsl(222, 47%, 8%) 100%);
+}
+
+/* Micro-Animations & Keyframes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulseBorder {
+    0%, 100% {
+        border-color: rgba(255, 255, 255, 0.06);
+    }
+    50% {
+        border-color: hsla(162, 80%, 40%, 0.4);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.pulse-border-hover:hover {
+    animation: pulseBorder 2s infinite ease-in-out;
+}
+
+/* Chat bubble aesthetics */
+.chat-bubble-patient {
+    background: linear-gradient(135deg, #312e81 0%, #1e1b4b 100%);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    border-top-right-radius: 2px;
+}
+
+.chat-bubble-ai {
+    background: rgba(30, 41, 59, 0.7);
+    border: 1px solid rgba(20, 184, 166, 0.15);
+    border-top-left-radius: 2px;
+}
+
+/* Custom interactive input fields */
+.premium-input {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #f8fafc;
+    transition: all 0.25s ease;
+}
+
+.premium-input:focus {
+    border-color: #14b8a6;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.15);
+    background: rgba(15, 23, 42, 0.85);
+}
+
+/* Interactive Status Pill Badges */
+.status-pill-confirmed {
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    color: #34d399;
+}
+
+.status-pill-pending {
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    color: #fbbf24;
+}
+
+.status-pill-cancelled {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #f87171;
+}
+
+/* Toast Notification Utility */
+.toast-container {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.toast {
+    background: rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(10px);
+    border-left: 4px solid #14b8a6;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 16px 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transform: translateX(120%);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.toast.show {
+    transform: translateX(0);
+}
+
+.toast-success {
+    border-left-color: #10b981;
+}
+
+.toast-error {
+    border-left-color: #ef4444;
+}
+
+.toast-info {
+    border-left-color: #6366f1;
+}
