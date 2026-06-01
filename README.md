@@ -36,19 +36,19 @@ A production-grade healthcare SaaS platform offering AI symptom checking, role-b
 
 ```mermaid
 graph TD
-    Client[Web Browser / Mobile] -->|HTTPS| Vercel[Vercel Frontend CDN]
-    Vercel -->|API Requests| FastAPI[Render Backend - FastAPI]
+    Client["Web Browser / Mobile"] -->|HTTPS| Vercel["Vercel Frontend CDN"]
+    Vercel -->|API Requests| FastAPI["Render Backend - FastAPI"]
     
     subgraph Backend Infrastructure
-    FastAPI <-->|SQLAlchemy| DB[(PostgreSQL Database)]
-    FastAPI -->|Verification| Firebase[Firebase Admin SDK]
+    FastAPI <-->|SQLAlchemy| DB[("PostgreSQL Database")]
+    FastAPI -->|Verification| Firebase["Firebase Admin SDK"]
     end
     
     subgraph External Integrations
-    FastAPI -->|Symptom Analysis| Gemini[Google Gemini AI]
-    FastAPI -->|Payments| Razorpay[Razorpay Gateway]
-    Client -->|WebRTC| Jitsi[Jitsi Video Meet]
-    Client -->|OAuth/Email| Firebase Auth
+    FastAPI -->|Symptom Analysis| Gemini["Google Gemini AI"]
+    FastAPI -->|Payments| Razorpay["Razorpay Gateway"]
+    Client -->|WebRTC| Jitsi["Jitsi Video Meet"]
+    Client -->|OAuth/Email| FirebaseAuth["Firebase Auth"]
     end
 ```
 
