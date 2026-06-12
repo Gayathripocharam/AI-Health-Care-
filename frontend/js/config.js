@@ -2,7 +2,7 @@
 const CONFIG = {
     // API Endpoint URL (Self-healing: uses FastAPI origin if served together, or falls back to port 8080)
     API_BASE_URL: window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost" 
-        ? "http://127.0.0.1:8081"
+        ? window.location.origin
         : "https://ai-healthcare-backend.onrender.com",
     
     // Paste your Firebase Config object here.

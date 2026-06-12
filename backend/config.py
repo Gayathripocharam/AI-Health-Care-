@@ -2,8 +2,10 @@ import os
 from pydantic_settings import BaseSettings, SettingsConfigDict
 from typing import Optional
 
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 class Settings(BaseSettings):
-    DATABASE_URL: str = "sqlite:///./healthcare.db"
+    DATABASE_URL: str = os.getenv("DATABASE_URL", f"sqlite:///{os.path.join(BASE_DIR, 'healthcare.db')}")
     
     # Feature Toggles
     USE_MOCK_AUTH: bool = True

@@ -1,4 +1,4 @@
-import CONFIG from './config.js';
+import CONFIG from './config.js?v=4';
 import { authService } from './auth/authService.js';
 
 // Elements
@@ -68,9 +68,12 @@ async function init() {
     // Fetch dashboard components
     await Promise.all([
         fetchDashboardAppointments(),
-        fetchDashboardAIHistory()
+        fetchDashboardAIHistory(),
+        fetchMedicalRecords()
     ]);
 }
+
+let globalAppointments = [];
 
 // Fetch Appointments
 async function fetchDashboardAppointments() {
@@ -84,13 +87,14 @@ async function fetchDashboardAppointments() {
         
         if (response.ok) {
             const appointments = await response.json();
+            globalAppointments = appointments;
             renderAppointments(appointments);
         } else {
             showToast("Failed to fetch appointment entries.", "error");
         }
     } catch (err) {
         console.error(err);
-        showToast("Backend Server is unreachable.", "error");
+        showToast("Backend error: " + err.message, "error");
     }
 }
 
@@ -525,3 +529,146 @@ function runRazorpayLiveCheckout(orderData, token) {
 
 // Run Init
 init();
+
+// --- Medical Records & Timeline Logic ---
+let globalRecords = [];
+
+async function fetchMedicalRecords() {
+    const token = await authService.getAuthToken();
+    try {
+        const response = await fetch(`${CONFIG.API_BASE_URL}/records`, {
+            headers: { "Authorization": `Bearer ${token}` }
+        });
+        if (response.ok) {
+            globalRecords = await response.json();
+            renderMedicalRecords(globalRecords);
+            renderTimeline(globalRecords, globalAppointments || []);
+        }
+    } catch (err) {
+        console.error("Error fetching records:", err);
+    }
+}
+
+function renderMedicalRecords(records) {
+    const recordsContainer = document.getElementById("medical-records-container");
+    if (!records || records.length === 0) {
+        recordsContainer.innerHTML = `<div class="py-6 text-center text-slate-500 text-xs">No records uploaded yet.</div>`;
+        return;
+    }
+    
+    recordsContainer.innerHTML = records.map(r => {
+        let icon = "📄";
+        if (r.record_type === "blood_report") icon = "🩸";
+        if (r.record_type === "xray") icon = "🦴";
+        if (r.record_type === "scan") icon = "🧠";
+        
+        return `
+            <div class="p-3 bg-slate-900/60 border border-slate-800 rounded-xl flex items-center justify-between hover:bg-slate-800/80 transition duration-150">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-lg bg-slate-950 flex items-center justify-center text-lg">${icon}</div>
+                    <div class="text-left">
+                        <h4 class="font-bold text-slate-200 text-xs">${r.title}</h4>
+                        <p class="text-[9px] text-slate-500 mt-0.5">${r.record_type.replace('_', ' ').toUpperCase()} • ${new Date(r.uploaded_at).toLocaleDateString()}</p>
+                    </div>
+                </div>
+                <a href="${CONFIG.API_BASE_URL}${r.file_url}" target="_blank" class="px-3 py-1.5 bg-slate-950 hover:bg-slate-900 border border-slate-800 text-teal-400 font-bold text-[10px] rounded-lg transition duration-150">View</a>
+            </div>
+        `;
+    }).join("");
+}
+
+function renderTimeline(records, appointments) {
+    const timelineContainer = document.getElementById("health-timeline-container");
+    const timelineItems = [];
+    
+    records.forEach(r => {
+        timelineItems.push({
+            date: new Date(r.uploaded_at),
+            title: `Uploaded ${r.record_type.replace('_', ' ')}`,
+            desc: r.title,
+            icon: "📎",
+            color: "text-blue-400"
+        });
+    });
+    
+    appointments.forEach(a => {
+        if (a.status === "completed") {
+            timelineItems.push({
+                date: new Date(a.date),
+                title: "Consultation Completed",
+                desc: `Dr. ${a.doctor ? a.doctor.user.name : "Specialist"} - ${a.doctor ? a.doctor.specialty : ""}`,
+                icon: "🩺",
+                color: "text-emerald-400"
+            });
+        }
+    });
+    
+    timelineItems.sort((a, b) => b.date - a.date); // Sort descending
+    
+    if (timelineItems.length === 0) {
+        timelineContainer.innerHTML = `<div class="py-6 text-center text-slate-500 text-xs pl-4">No events found in timeline.</div>`;
+        return;
+    }
+    
+    timelineContainer.innerHTML = timelineItems.map((item, index) => {
+        const isLast = index === timelineItems.length - 1;
+        return `
+            <div class="relative pl-6 \${!isLast ? 'pb-6' : ''}">
+                <div class="absolute left-[-5px] top-1 w-2.5 h-2.5 rounded-full bg-slate-900 border-2 border-slate-700"></div>
+                <div class="text-[9px] font-bold text-slate-500 mb-0.5">\${item.date.toLocaleDateString()}</div>
+                <h4 class="text-xs font-bold text-white mb-1 flex items-center gap-1">
+                    <span>\${item.icon}</span> <span class="\${item.color}">\${item.title}</span>
+                </h4>
+                <p class="text-[10px] text-slate-400">\${item.desc}</p>
+            </div>
+        `;
+    }).join("");
+}
+
+// Upload Listener
+const btnUpload = document.getElementById("btn-upload-record");
+if(btnUpload) {
+    btnUpload.addEventListener("click", async () => {
+        const title = document.getElementById("record-title").value;
+        const type = document.getElementById("record-type").value;
+        const fileInput = document.getElementById("record-file");
+        
+        if (!title || !fileInput.files[0]) {
+            showToast("Please enter a title and select a file.", "error");
+            return;
+        }
+        
+        const formData = new FormData();
+        formData.append("title", title);
+        formData.append("record_type", type);
+        formData.append("file", fileInput.files[0]);
+        
+        const token = await authService.getAuthToken();
+        const btnText = btnUpload.innerHTML;
+        btnUpload.innerHTML = "Uploading...";
+        btnUpload.disabled = true;
+        
+        try {
+            const response = await fetch(`${CONFIG.API_BASE_URL}/records/upload`, {
+                method: "POST",
+                headers: { "Authorization": `Bearer ${token}` },
+                body: formData
+            });
+            
+            if (response.ok) {
+                showToast("Record uploaded successfully!");
+                document.getElementById("record-title").value = "";
+                fileInput.value = "";
+                await fetchMedicalRecords();
+            } else {
+                showToast("Failed to upload record.", "error");
+            }
+        } catch(err) {
+            console.error(err);
+            showToast("Upload error.", "error");
+        } finally {
+            btnUpload.innerHTML = btnText;
+            btnUpload.disabled = false;
+        }
+    });
+}

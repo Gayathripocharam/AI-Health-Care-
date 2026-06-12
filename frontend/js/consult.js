@@ -1,5 +1,5 @@
-import CONFIG from './config.js';
-import { authService } from './auth.js?v=2';
+import CONFIG from './config.js?v=4';
+import { authService } from './auth/authService.js';
 
 // Elements
 const jitsiIframeTarget = document.getElementById("jitsi-iframe-target");
@@ -134,7 +134,7 @@ function launchVideoCall(roomId) {
         configOverwrite: {
             startWithAudioMuted: false,
             startWithVideoMuted: false,
-            prejoinPageEnabled: false // Skip Jitsi pre-join checking screen for immediate connection
+            prejoinPageEnabled: true
         },
         interfaceConfigOverwrite: {
             MOBILE_APP_PROMO: false,

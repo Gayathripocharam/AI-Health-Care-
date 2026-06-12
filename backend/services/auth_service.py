@@ -10,10 +10,23 @@ def verify_token(token: str) -> dict:
     """
     if settings.USE_MOCK_AUTH or not firebase_initialized:
         if token.startswith("mock_"):
-            parts = token.split("_")
-            uid = parts[1] if len(parts) > 1 else "default_patient"
-            role = parts[2] if len(parts) > 2 else "patient"
-            name = parts[3].replace("-", " ") if len(parts) > 3 else f"Mock User {uid}"
+            uid = "patient_dev"
+            role = "patient"
+            name = "Mock User"
+            
+            if "doc_jenkins_uid" in token:
+                uid = "doc_jenkins_uid"
+                role = "doctor"
+                name = "Dr. Sarah Jenkins"
+            elif "patient_dev" in token:
+                uid = "patient_dev"
+                role = "patient"
+                name = "John Mock"
+            else:
+                # Fallback for old simple format if needed
+                parts = token.split("_")
+                if len(parts) > 1:
+                    uid = parts[1]
             
             return {
                 "uid": uid,

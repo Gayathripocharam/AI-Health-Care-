@@ -1,4 +1,4 @@
-import CONFIG from '../config.js';
+import CONFIG from '../config.js?v=4';
 import { firebaseManager } from './firebase.js';
 import { requireAuth, requireGuest } from './guards.js';
 import { DEFAULT_ROLE } from './roles.js';
@@ -58,7 +58,7 @@ class AuthService {
     async signUp(name, email, password, role = DEFAULT_ROLE) {
         await this.initPromise;
         if (firebaseManager.isMock) {
-            const uid = "patient_" + Math.random().toString(36).substr(2, 9);
+            const uid = role === "doctor" ? "doc_jenkins_uid" : "patient_dev";
             this.currentUser = { id: uid, email, name, role };
             localStorage.setItem("mock_user", JSON.stringify(this.currentUser));
             await this.syncUserWithBackend();
@@ -116,7 +116,7 @@ class AuthService {
     async loginWithGoogle(role = DEFAULT_ROLE) {
         await this.initPromise;
         if (firebaseManager.isMock) {
-            const uid = "google_" + Math.random().toString(36).substr(2, 9);
+            const uid = role === "doctor" ? "doc_jenkins_uid" : "patient_dev";
             this.currentUser = { id: uid, email: "mock.google@example.com", name: "Mock Google User", role: role };
             localStorage.setItem("mock_user", JSON.stringify(this.currentUser));
             await this.syncUserWithBackend();

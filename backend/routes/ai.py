@@ -10,7 +10,7 @@ from backend.limiter import limiter
 
 router = APIRouter(prefix="/ai", tags=["AI Health Assistant"])
 
-@router.post("/chat", response_model=AIChatResponse)
+@router.post("/analyze_symptoms", response_model=AIChatResponse)
 @limiter.limit("5/minute")
 def chat_with_assistant(
     request: Request,

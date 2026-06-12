@@ -18,6 +18,16 @@ class UserResponse(UserBase):
     class Config:
         from_attributes = True
 
+# --- HOSPITAL SCHEMAS ---
+class HospitalResponse(BaseModel):
+    id: int
+    name: str
+    location: str
+    rating: float
+    
+    class Config:
+        from_attributes = True
+
 # --- DOCTOR SCHEMAS ---
 class DoctorBase(BaseModel):
     specialty: str
@@ -34,7 +44,9 @@ class DoctorCreate(DoctorBase):
 class DoctorResponse(DoctorBase):
     id: int
     user_id: str
+    hospital_id: Optional[int] = None
     user: UserResponse
+    hospital: Optional[HospitalResponse] = None
     
     class Config:
         from_attributes = True
@@ -106,6 +118,25 @@ class PrescriptionResponse(PrescriptionBase):
     id: str
     appointment_id: str
     created_at: datetime
+    
+    class Config:
+        from_attributes = True
+
+# --- REVIEW SCHEMAS ---
+class ReviewCreate(BaseModel):
+    appointment_id: str
+    rating: float
+    comment: Optional[str] = None
+
+class ReviewResponse(BaseModel):
+    id: str
+    patient_id: str
+    doctor_id: int
+    appointment_id: Optional[str] = None
+    rating: float
+    comment: Optional[str] = None
+    created_at: datetime
+    patient: UserResponse
     
     class Config:
         from_attributes = True

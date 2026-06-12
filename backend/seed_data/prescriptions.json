@@ -1,0 +1,886 @@
+[
+    {
+        "id": "cec87f57-18cf-4f58-9292-8b150508db17",
+        "appointment_id": "78cd9187-aa88-4c3e-8129-6e7710517fa1",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "c7991d72-5699-44ac-81cf-f43b85b8a27b",
+        "appointment_id": "d7448881-58b9-47dd-888b-be131489d04f",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "1fae942f-d0a9-4c36-8d13-86dc92144c75",
+        "appointment_id": "150462b8-cc4d-422f-a9ab-778f2a060ff2",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "2806e16b-e68a-45c3-a5bc-9254a6d2d085",
+        "appointment_id": "74aa6040-4733-45af-84ad-d5a5c1e12ae3",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "ed5c373d-c2fb-478f-85ce-1d67b803bcc3",
+        "appointment_id": "f7f558cc-4c06-4858-a053-45748dbf588e",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "489d1b07-82ae-4856-98bf-baa97a20d790",
+        "appointment_id": "1f4d7d5a-4ff2-4dff-a469-50fbd4c17db1",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "8288509b-82fb-421b-bad1-b9c6941a3269",
+        "appointment_id": "a2af4d26-ceb9-481d-ad4d-80ce7f65fd95",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "0a5276cd-b3b5-40f2-8141-e17d0c9f83d2",
+        "appointment_id": "fb0bbb4e-9a73-40fd-8a32-9880a0de5888",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "b990734e-6a41-4a10-b016-c7b240fd7280",
+        "appointment_id": "d8d52a4b-d117-4c11-a048-81e4e81f5442",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "e182dc59-368d-4f2d-a1cf-dcc0319b7458",
+        "appointment_id": "c3173f4b-9785-44bb-ae4e-290c43d06c76",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "b6d6a91b-25a0-4a1e-b0a2-34fe81aed59b",
+        "appointment_id": "c4f24fab-7178-45d3-95f4-41d3cd26a04a",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "85665492-ba5e-4ff9-a976-03be6584663d",
+        "appointment_id": "a459dbe2-a956-4a7b-82d2-e8a5dccad466",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "a2e51ca5-4f21-4bd6-8e7c-34c30292600b",
+        "appointment_id": "0185883e-b700-4067-8248-6f01d0b0d729",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "434729af-73aa-4991-b3b2-9ef6623ffb96",
+        "appointment_id": "2952d2be-1e92-4a9b-9039-f9223b0ee8a2",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "1f01096e-e125-40d5-975f-104f20816b28",
+        "appointment_id": "a09737e0-4aef-41e4-8881-5b180d4503e1",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "71441edf-cfbe-4abd-b39a-48d20c1ac111",
+        "appointment_id": "76f4b923-3c24-41a6-b325-9c30a4db5ecd",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "55f0dd7e-f6b8-4141-9d52-f43225696502",
+        "appointment_id": "358781f0-a86d-4ffc-a088-963836c9e30c",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "6ab676c7-4ff9-4bc9-8883-cb142862f99d",
+        "appointment_id": "e1462b68-b22d-486d-9b0c-c5ebddb8847e",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "f3f61e04-818a-4000-a09a-f4cbdd44122e",
+        "appointment_id": "225c887a-4de7-459b-83f2-a7e395b4a090",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "b86147c8-86ae-4e3c-a84a-7d56a5059bcf",
+        "appointment_id": "a74d444a-d357-4fa1-a3e1-cb359f8445a9",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "3b1f9ef8-4240-4260-bb84-99cc52c5e157",
+        "appointment_id": "1bdc5c18-d025-4fbd-8e71-cc49c46d1cba",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "fe0e782f-c35a-443f-af78-c848cf722dd5",
+        "appointment_id": "55f2e7e1-3986-477e-bdf7-f42339511a11",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "463acaef-6735-441e-b5de-687ef47f889d",
+        "appointment_id": "9fb43faa-0ae8-463c-b966-eba5492e9e43",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "89e88a4d-65da-48a8-91bb-9a384b5b2487",
+        "appointment_id": "f0b4e526-4dcc-4129-a6ed-cc8c30b6bea7",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "97ca24c5-9b5a-41cd-ba89-caf41c1c7f46",
+        "appointment_id": "31ebae05-f165-44b9-b8ea-951b87c42074",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "15650e9a-b95c-4ff4-acf2-bc30de5d8997",
+        "appointment_id": "21163235-fe81-43a6-bd74-f58c7b1584d8",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "89e1b679-05a2-401e-b5e4-5685eeb31398",
+        "appointment_id": "f25438c0-fe7d-432c-8b0a-0e0b334b29e1",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "82c21bb8-84cf-4373-b293-cf9865bf6529",
+        "appointment_id": "5d33e4ca-ea6e-4569-b184-96b4ad1a9ed0",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "7edf39f3-1160-468f-83a6-fb78152e2ffe",
+        "appointment_id": "195d8661-4451-47d5-ab63-fbfb768fbd07",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "7d8510b7-c249-488e-9df4-78b5db630d1a",
+        "appointment_id": "fedd9cb9-efbf-4573-8854-a4b68689144e",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "3516c988-022c-4b66-9328-ec620a004680",
+        "appointment_id": "d06f549a-b811-4125-b094-5a1c69a41c49",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "d375e3d8-0eb2-4c87-bd5c-2d2d76d944ed",
+        "appointment_id": "9768f348-5d0a-492f-85e4-c9224ae0b84d",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "04ab043d-44b3-42c6-8bc2-9d2e0ee0df50",
+        "appointment_id": "8e0bdc69-0efc-4c6c-92b1-f8811a5933ac",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "4eaaa3e7-185f-4a4a-b4f1-18b90dc8db70",
+        "appointment_id": "eb185e20-89f4-44d2-9ec5-1d71e99ff37f",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "2bdfaee1-98cf-48ae-bee1-430099e25c87",
+        "appointment_id": "b931eae8-725b-4a63-b782-534c256e5b54",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "2e4718c2-d133-4d40-898b-b29c7740d1f7",
+        "appointment_id": "01ffad19-aec9-40b3-95e6-3b98f86d18bd",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "b1a95667-fdd9-4b51-8722-58b4a8d046cd",
+        "appointment_id": "a5c8d91c-dbe8-4997-844d-6d24b54f3fee",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "f32a82f5-5d17-4b79-bf88-b174cec49720",
+        "appointment_id": "a141a381-10bd-4dfb-a653-5b0e744e907b",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "fc010738-45fe-4222-875b-486b0699ea5c",
+        "appointment_id": "9c68facb-216b-427c-a6a8-dba199603cd0",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "1eae9d14-2cfb-4477-b33f-0e3ad5d5b87d",
+        "appointment_id": "b4f2dba6-569f-4086-bfa1-9fafd443b100",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "2096efd9-135d-4c9b-a09e-36c1cbe239c2",
+        "appointment_id": "5e893595-c843-4033-85c4-a8e564306b81",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "cdb3fdb2-5a58-4ae1-80f8-04ef285decee",
+        "appointment_id": "35db55bb-c48b-4070-8934-cc19bef4baa2",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "692d4939-0351-49d0-bc74-6740094c6c2c",
+        "appointment_id": "c1cd3c4d-c582-4629-b3a1-332917a67db7",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "66bc295b-048f-417b-9320-f24c6481a4be",
+        "appointment_id": "c097804c-185b-4a8b-8312-89e2342f1360",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "01fbb803-c5ef-45f6-86c0-846dcfc640c3",
+        "appointment_id": "2d7fa265-28a1-4256-bf63-48788053e30e",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "867b1180-7d90-4c55-92da-90f21b6adc4f",
+        "appointment_id": "3c80a671-30af-4b5b-b877-370a13eb79b9",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "d0d85dbd-89ec-4428-93f1-246e17dd42fb",
+        "appointment_id": "c0d0783f-8085-4fe3-8942-08a15f173756",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "4efd0f86-9550-4f49-b80f-6d58ff989fab",
+        "appointment_id": "d0f14f5e-efc1-4e8b-9056-5383e4020ecd",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "74a3c03b-548c-4210-ab6f-d5757849386f",
+        "appointment_id": "ecafdcf6-8c25-4246-b1b1-49dd2c077db2",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "77e7229b-0899-449e-b521-49dd12c01813",
+        "appointment_id": "43d3e8b3-fed4-428d-806a-05dedbbc3bd1",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "f89f2ef9-bf03-4de7-819c-18850a1e8ecf",
+        "appointment_id": "d46fa7b9-c035-4aca-a6e3-d445bae8fd9f",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    },
+    {
+        "id": "b5b05bfc-68f7-4eab-bfe5-f3d891550848",
+        "appointment_id": "d3dcb79c-3a3b-466d-b46a-6cb6e3ef1c6f",
+        "medicines": [
+            {
+                "name": "Paracetamol 500mg",
+                "dosage": "Twice a day",
+                "duration": "5 days"
+            },
+            {
+                "name": "Vitamin C",
+                "dosage": "Once a day",
+                "duration": "10 days"
+            }
+        ],
+        "notes": "Drink plenty of water and rest."
+    }
+]

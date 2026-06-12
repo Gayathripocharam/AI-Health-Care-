@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "name": "Apollo Hospitals",
+        "location": "Jubilee Hills, Hyderabad",
+        "contact": "+91 40 2360 7777",
+        "description": "Apollo Hospitals, Jubilee Hills is a 470-bed multispecialty facility offering state-of-the-art diagnostic and clinical care. It is a JCI-accredited facility.",
+        "rating": 4.8,
+        "specialties_available": ["Cardiology", "Neurology", "Orthopedics", "Pediatrics", "Dermatology", "Psychiatry", "General Physician"]
+    },
+    {
+        "id": 2,
+        "name": "Yashoda Hospitals",
+        "location": "Secunderabad",
+        "contact": "+91 40 4567 4567",
+        "description": "Yashoda Hospitals is a premier healthcare provider recognized for its cutting-edge infrastructure and patient-centric approach.",
+        "rating": 4.7,
+        "specialties_available": ["Cardiology", "Orthopedics", "General Physician", "Neurology"]
+    },
+    {
+        "id": 3,
+        "name": "CARE Hospitals",
+        "location": "Banjara Hills, Hyderabad",
+        "contact": "+91 40 6165 6565",
+        "description": "CARE Hospitals delivers high-quality tertiary care across multiple specialties with a focus on affordability and clinical excellence.",
+        "rating": 4.6,
+        "specialties_available": ["Cardiology", "Pediatrics", "Dermatology", "General Physician"]
+    },
+    {
+        "id": 4,
+        "name": "AIG Hospitals",
+        "location": "Gachibowli, Hyderabad",
+        "contact": "+91 40 4244 4222",
+        "description": "Asian Institute of Gastroenterology (AIG) is a multi-specialty hospital world-renowned for its clinical research and advanced care.",
+        "rating": 4.9,
+        "specialties_available": ["General Physician", "Cardiology", "Neurology", "Orthopedics", "Psychiatry"]
+    },
+    {
+        "id": 5,
+        "name": "KIMS Hospitals",
+        "location": "Kondapur, Hyderabad",
+        "contact": "+91 40 4488 5000",
+        "description": "Krishna Institute of Medical Sciences (KIMS) offers comprehensive medical services with a modern infrastructure and experienced specialists.",
+        "rating": 4.6,
+        "specialties_available": ["Pediatrics", "Dermatology", "Orthopedics", "General Physician", "Psychiatry"]
+    }
+]

@@ -1,4 +1,4 @@
-import CONFIG from './config.js';
+import CONFIG from './config.js?v=4';
 import { authService } from './auth/authService.js';
 
 // Elements
@@ -265,7 +265,7 @@ async function submitChatMessage(messageText) {
     // 3. Request analysis from FastAPI backend
     const token = await authService.getAuthToken();
     try {
-        const response = await fetch(`${CONFIG.API_BASE_URL}/ai/chat`, {
+        const response = await fetch(`${CONFIG.API_BASE_URL}/ai/analyze_symptoms`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
